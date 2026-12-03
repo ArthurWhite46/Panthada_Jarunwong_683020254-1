@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#17191f"/>
+  <rect width="1440" height="42" fill="#252830"/>
+  <circle cx="20" cy="21" r="6" fill="#f77669"/>
+  <circle cx="41" cy="21" r="6" fill="#e5c07b"/>
+  <circle cx="62" cy="21" r="6" fill="#98c379"/>
+  <text x="720" y="27" text-anchor="middle" fill="#d7dae0" font-family="DejaVu Sans, sans-serif" font-size="14">Python project environment — Northwind dbt</text>
+
+  <rect x="0" y="42" width="310" height="858" fill="#20232a"/>
+  <text x="24" y="82" fill="#abb2bf" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="bold">PROJECT EXPLORER</text>
+  <text x="24" y="119" fill="#e5c07b" font-family="DejaVu Sans Mono, monospace" font-size="14">▾ Panthada_Jarunwong</text>
+  <text x="46" y="151" fill="#abb2bf" font-family="DejaVu Sans Mono, monospace" font-size="13">▾ .venv</text>
+  <text x="68" y="178" fill="#98c379" font-family="DejaVu Sans Mono, monospace" font-size="12">Python environment active</text>
+  <text x="46" y="214" fill="#abb2bf" font-family="DejaVu Sans Mono, monospace" font-size="13">▾ models</text>
+  <text x="68" y="241" fill="#abb2bf" font-family="DejaVu Sans Mono, monospace" font-size="13">▾ staging</text>
+  <text x="90" y="268" fill="#61afef" font-family="DejaVu Sans Mono, monospace" font-size="12">stg_customers.sql</text>
+  <text x="90" y="293" fill="#61afef" font-family="DejaVu Sans Mono, monospace" font-size="12">stg_employees.sql</text>
+  <text x="90" y="318" fill="#61afef" font-family="DejaVu Sans Mono, monospace" font-size="12">stg_orders.sql</text>
+  <text x="90" y="343" fill="#61afef" font-family="DejaVu Sans Mono, monospace" font-size="12">stg_products.sql</text>
+  <text x="90" y="368" fill="#61afef" font-family="DejaVu Sans Mono, monospace" font-size="12">stg_shippers.sql</text>
+  <text x="90" y="393" fill="#61afef" font-family="DejaVu Sans Mono, monospace" font-size="12">stg_suppliers.sql</text>
+  <line x1="20" y1="423" x2="290" y2="423" stroke="#383c45"/>
+  <text x="24" y="457" fill="#abb2bf" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="bold">DUCKDB CATALOG</text>
+  <text x="46" y="493" fill="#abb2bf" font-family="DejaVu Sans Mono, monospace" font-size="13">▾ northwind_dw.duckdb</text>
+  <text x="68" y="521" fill="#abb2bf" font-family="DejaVu Sans Mono, monospace" font-size="13">▾ main_staging</text>
+  <rect x="54" y="535" width="236" height="31" rx="4" fill="#2c3442"/>
+  <text x="76" y="556" fill="#61afef" font-family="DejaVu Sans Mono, monospace" font-size="12">6 views</text>
+
+  <rect x="310" y="42" width="1130" height="50" fill="#1c1f26"/>
+  <text x="342" y="74" fill="#abb2bf" font-family="DejaVu Sans Mono, monospace" font-size="13">northwind_dw.duckdb</text>
+  <text x="512" y="74" fill="#5c6370" font-family="DejaVu Sans Mono, monospace" font-size="13">›</text>
+  <text x="536" y="74" fill="#61afef" font-family="DejaVu Sans Mono, monospace" font-size="13">main_staging</text>
+  <rect x="338" y="123" width="1064" height="112" rx="8" fill="#20232a" stroke="#383c45"/>
+  <text x="366" y="158" fill="#e5c07b" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="bold">STAGING SCHEMA</text>
+  <text x="366" y="196" fill="#e6e8eb" font-family="DejaVu Sans Mono, monospace" font-size="23">main_staging</text>
+  <text x="1372" y="190" text-anchor="end" fill="#98c379" font-family="DejaVu Sans Mono, monospace" font-size="14">6 / 6 views built</text>
+
+  <text x="342" y="284" fill="#abb2bf" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="bold">RELATIONS</text>
+  <rect x="338" y="302" width="1064" height="45" rx="4" fill="#252830"/>
+  <text x="365" y="330" fill="#abb2bf" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="bold">NAME</text>
+  <text x="1140" y="330" fill="#abb2bf" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="bold">TYPE</text>
+  <text x="1330" y="330" fill="#abb2bf" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="bold">STATUS</text>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="14">
+    <rect x="338" y="347" width="1064" height="62" fill="#1c1f26"/>
+    <text x="365" y="384" fill="#61afef">stg_customers</text><text x="1140" y="384" fill="#abb2bf">VIEW</text><text x="1330" y="384" fill="#98c379">✓ READY</text>
+    <rect x="338" y="409" width="1064" height="62" fill="#20232a"/>
+    <text x="365" y="446" fill="#61afef">stg_employees</text><text x="1140" y="446" fill="#abb2bf">VIEW</text><text x="1330" y="446" fill="#98c379">✓ READY</text>
+    <rect x="338" y="471" width="1064" height="62" fill="#1c1f26"/>
+    <text x="365" y="508" fill="#61afef">stg_orders</text><text x="1140" y="508" fill="#abb2bf">VIEW</text><text x="1330" y="508" fill="#98c379">✓ READY</text>
+    <rect x="338" y="533" width="1064" height="62" fill="#20232a"/>
+    <text x="365" y="570" fill="#61afef">stg_products</text><text x="1140" y="570" fill="#abb2bf">VIEW</text><text x="1330" y="570" fill="#98c379">✓ READY</text>
+    <rect x="338" y="595" width="1064" height="62" fill="#1c1f26"/>
+    <text x="365" y="632" fill="#61afef">stg_shippers</text><text x="1140" y="632" fill="#abb2bf">VIEW</text><text x="1330" y="632" fill="#98c379">✓ READY</text>
+    <rect x="338" y="657" width="1064" height="62" fill="#20232a"/>
+    <text x="365" y="694" fill="#61afef">stg_suppliers</text><text x="1140" y="694" fill="#abb2bf">VIEW</text><text x="1330" y="694" fill="#98c379">✓ READY</text>
+  </g>
+  <text x="342" y="765" fill="#7f8794" font-family="DejaVu Sans, sans-serif" font-size="12">Catalog verified from northwind_dw.duckdb using the project .venv DuckDB client.</text>
+  <rect x="310" y="816" width="1130" height="84" fill="#181a20"/>
+  <text x="342" y="843" fill="#abb2bf" font-family="DejaVu Sans Mono, monospace" font-size="12">$ .venv/bin/dbt run --profiles-dir .</text>
+  <text x="342" y="869" fill="#98c379" font-family="DejaVu Sans Mono, monospace" font-size="12">Completed successfully  |  PASS=6  ERROR=0  TOTAL=6</text>
+</svg>
